@@ -1,0 +1,6 @@
+{
+  "name": "PlantGuard AI – Smart Plant Disease Detector",
+  "description": "AI-powered plant leaf disease detection, preliminary diagnostic reports, bilingual AI Plant Doctor, crop disease library, and real-time plant health analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
